@@ -5,9 +5,9 @@ import { Reveal, Section } from "./ui";
 
 // [icon, label, link, detail]. A card is hidden when its link is empty.
 const CONTACTS: [string, string, string, string][] = [
+  ["in", "LinkedIn", PROFILE.linkedin, "View my profile"],
   ["@", "Email", PROFILE.email ? `mailto:${PROFILE.email}` : "", PROFILE.email],
   ["☎", "Phone", PROFILE.phone ? `tel:${PROFILE.phone}` : "", PROFILE.phoneDisplay],
-  ["in", "LinkedIn", PROFILE.linkedin, "View my profile"],
   ["{ }", "GitHub", PROFILE.github, "View my code"],
 ];
 

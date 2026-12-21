@@ -213,7 +213,6 @@ export const CERT_TABS: CertTab[] = [
       { name: "SQL (Basic)", issuer: "HackerRank", year: "2026", status: "Earned", image: "/certificates/sql-basic.jpg", link: "" },
       { name: "Data Analytics Bootcamp", issuer: "Alex The Analyst", year: "2026", status: "Earned", image: "/certificates/data-analyst-bootcamp.jpg", link: "" },
       { name: "Google Prompting Essentials", issuer: "Google, Coursera", year: "2026", status: "Earned", image: "/certificates/google-prompting-essentials.jpg", link: "https://www.credly.com/go/6rvgs4YF" },
-      { name: "Microsoft Fabric Analytics Engineer (DP-600)", issuer: "Microsoft", year: "2026", status: "In progress", image: "", link: "" },
     ],
   },
   {
