@@ -1,34 +1,27 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Bricolage_Grotesque, Schibsted_Grotesk } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"] });
+const schibsted = Schibsted_Grotesk({ variable: "--font-schibsted", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Omkar's Portfolio",
-  description: "Modern, minimalist, and responsive portfolio website built with Next.js and Tailwind CSS.",
+  title: "Omkar Pawar | Data Analyst Portfolio",
+  description:
+    "Entry-level Data Analyst skilled in SQL, Python (Pandas), Excel and Power BI. Explore case studies, dashboards and analysis projects.",
+  openGraph: {
+    title: "Omkar Pawar | Data Analyst Portfolio",
+    description: "SQL, Python, Power BI and Excel projects with real business insights.",
+    type: "website",
+  },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = { themeColor: "#0b1020" };
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+      <body className={`${bricolage.variable} ${schibsted.variable} antialiased`}>{children}</body>
     </html>
   );
 }
